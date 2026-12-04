@@ -1,0 +1,38 @@
+﻿Model: "Discriminator"
+_________________________________________________________________
+ Layer (type)                Output Shape              Param #
+=================================================================
+ conv2d (Conv2D)             (None, 32, 32, 64)        3136
+
+ leaky_re_lu (LeakyReLU)     (None, 32, 32, 64)        0
+
+ conv2d_1 (Conv2D)           (None, 16, 16, 128)       131072
+
+ batch_normalization_4 (Bat  (None, 16, 16, 128)       512
+ chNormalization)
+
+ leaky_re_lu_1 (LeakyReLU)   (None, 16, 16, 128)       0
+
+ conv2d_2 (Conv2D)           (None, 8, 8, 256)         524288
+
+ batch_normalization_5 (Bat  (None, 8, 8, 256)         1024
+ chNormalization)
+
+ leaky_re_lu_2 (LeakyReLU)   (None, 8, 8, 256)         0
+
+ conv2d_3 (Conv2D)           (None, 4, 4, 512)         2097152
+
+ batch_normalization_6 (Bat  (None, 4, 4, 512)         2048
+ chNormalization)
+
+ leaky_re_lu_3 (LeakyReLU)   (None, 4, 4, 512)         0
+
+ flatten (Flatten)           (None, 8192)              0
+
+ real_or_fake (Dense)        (None, 1)                 8193
+
+=================================================================
+Total params: 2767425 (10.56 MB)
+Trainable params: 2765633 (10.55 MB)
+Non-trainable params: 1792 (7.00 KB)
+_________________________________________________________________

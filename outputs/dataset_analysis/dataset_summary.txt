@@ -1,0 +1,13 @@
+CelebA Dataset Summary
+==================================================
+
+Total images: 202599
+Valid images: 202599
+Corrupted images: 0
+Unexpected sizes: 0
+
+Image Dimensions:
+(178, 218): 202599
+
+Image Color Modes:
+RGB: 202599

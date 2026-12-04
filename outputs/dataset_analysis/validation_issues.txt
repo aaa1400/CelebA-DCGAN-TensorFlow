@@ -1,0 +1,8 @@
+CelebA Validation Issues
+==================================================
+
+Corrupted Images:
+None
+
+Unexpected Image Dimensions:
+None

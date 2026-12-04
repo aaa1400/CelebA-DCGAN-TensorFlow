@@ -1,0 +1,45 @@
+﻿Model: "Generator"
+_________________________________________________________________
+ Layer (type)                Output Shape              Param #
+=================================================================
+ dense (Dense)               (None, 8192)              819200
+
+ reshape (Reshape)           (None, 4, 4, 512)         0
+
+ batch_normalization (Batch  (None, 4, 4, 512)         2048
+ Normalization)
+
+ re_lu (ReLU)                (None, 4, 4, 512)         0
+
+ conv2d_transpose (Conv2DTr  (None, 8, 8, 256)         2097152
+ anspose)
+
+ batch_normalization_1 (Bat  (None, 8, 8, 256)         1024
+ chNormalization)
+
+ re_lu_1 (ReLU)              (None, 8, 8, 256)         0
+
+ conv2d_transpose_1 (Conv2D  (None, 16, 16, 128)       524288
+ Transpose)
+
+ batch_normalization_2 (Bat  (None, 16, 16, 128)       512
+ chNormalization)
+
+ re_lu_2 (ReLU)              (None, 16, 16, 128)       0
+
+ conv2d_transpose_2 (Conv2D  (None, 32, 32, 64)        131072
+ Transpose)
+
+ batch_normalization_3 (Bat  (None, 32, 32, 64)        256
+ chNormalization)
+
+ re_lu_3 (ReLU)              (None, 32, 32, 64)        0
+
+ generated_image (Conv2DTra  (None, 64, 64, 3)         3075
+ nspose)
+
+=================================================================
+Total params: 3578627 (13.65 MB)
+Trainable params: 3576707 (13.64 MB)
+Non-trainable params: 1920 (7.50 KB)
+_________________________________________________________________

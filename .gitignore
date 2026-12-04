@@ -1,0 +1,29 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Dataset
+dataset/
+
+# Model checkpoints (large files)
+outputs/checkpoints/
+
+# Generated image experiments
+outputs/generated_samples/
+
+# Diagnostic images
+outputs/diagnostics/
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Backup training scripts
+*_backup.py

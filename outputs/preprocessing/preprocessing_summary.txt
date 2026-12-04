@@ -1,0 +1,12 @@
+CelebA Preprocessing Summary
+========================================
+
+Total images: 202599
+Image size: 64x64
+Channels: 3 (RGB)
+Center crop: 178x178
+Resize method: Bilinear
+Normalization range: [-1, 1]
+Batch size: 25
+First batch shape: (25, 64, 64, 3)
+Validation: PASSED
